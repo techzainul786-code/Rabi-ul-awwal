@@ -1,0 +1,183 @@
+<script type="text/javascript">
+	atOptions = {
+		'key' : '1587c06a1c6703489254cb31589d633a',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/1587c06a1c6703489254cb31589d633a/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rabi ul Awwal Mubarak</title>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #000; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: white; }
+        .screen { position: fixed; top: 0; left: 0; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; box-sizing: border-box; transition: opacity 0.5s ease; }
+        .hidden { display: none; }
+
+        /* Screens */
+        #splash-screen { z-index: 1000; background-color: #000; cursor: pointer; }
+        #splash-screen img { width: 150px; height: 150px; border-radius: 50%; }
+        #splash-screen p { font-size: 28px; font-weight: bold; margin-top: 20px; animation: blink 1.5s linear infinite; }
+        @keyframes blink { 0% { opacity: 0; } 50% { opacity: 1; } 100% { opacity: 0; } }
+
+        #name-entry-screen { z-index: 900; background-color: #000; }
+        #name-entry-gumbad { max-width: 70%; max-height: 50vh; border-radius: 15px; margin-bottom: 20px; z-index: 10; }
+        #name-input { width: 80%; max-width: 300px; padding: 15px; font-size: 18px; border-radius: 25px; border: 2px solid #25D366; text-align: center; background-color: rgba(0,0,0,0.5); color: white; z-index: 10; }
+        #submit-name-button { margin-top: 20px; padding: 12px 30px; font-size: 20px; font-weight: bold; color: white; background-color: #25D366; border: none; border-radius: 25px; cursor: pointer; z-index: 10; }
+
+        #main-content { z-index: 800; overflow: hidden; }
+        #greeting-message { margin-top: 20px; padding: 0 15px; font-size: 2em; font-weight: bold; color: #fff; animation: glow 1.5s ease-in-out infinite alternate; z-index: 10; }
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #FFD700, 0 0 40px #FFD700; }
+            to { text-shadow: 0 0 20px #fff, 0 0 30px #fcae05, 0 0 40px #fcae05, 0 0 50px #fcae05; }
+        }
+        #final-gumbad-image { max-width: 70%; max-height: 50vh; border-radius: 15px; z-index: 10; }
+
+        /* Common Styles */
+        .side-images { position: absolute; top: 0; width: 65px; height: 100%; overflow: hidden; }
+        .left { left: 5px; }
+        .right { right: 5px; }
+        .scrolling-wrapper { animation: 25s linear infinite; }
+        .left .scrolling-wrapper { animation-name: scroll-up; }
+        .right .scrolling-wrapper { animation-name: scroll-down; }
+        .side-images img { width: 100%; display: block; }
+        @keyframes scroll-up { 0% { transform: translateY(0); } 100% { transform: translateY(-50%); } }
+        @keyframes scroll-down { 0% { transform: translateY(-50%); } 100% { transform: translateY(0); } }
+        .fireworks-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; }
+        .firework { position: absolute; width: 4px; height: 4px; background-color: #fff; border-radius: 50%; animation: firework-animation 1.5s ease-out forwards; }
+        @keyframes firework-animation { 0% { transform: translateY(100vh) scale(1); } 100% { transform: translateY(10vh) scale(0); opacity: 0; } }
+        #share-button { display: inline-flex; align-items: center; justify-content: center; background-color: #25D366; color: white; padding: 12px 22px; border-radius: 25px; text-decoration: none; font-size: 18px; font-weight: bold; border: none; cursor: pointer; position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); z-index: 10; }
+        #share-button img { width: 24px; height: 24px; margin-right: 10px; }
+    </style>
+</head>
+<body>
+
+    <div id="splash-screen" class="screen">
+        <img src="chand.gif" alt="Chand"><p>इस चाँद को टच करें</p>
+    </div>
+
+    <div id="name-entry-screen" class="screen hidden">
+        <div class="side-images left"><div class="scrolling-wrapper"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"></div></div>
+        <img id="name-entry-gumbad" src="gumbad.gif" alt="Gumbad">
+        <input type="text" id="name-input" placeholder="Yahan Apna Naam Likhein...">
+        <button id="submit-name-button">Aage Badhein</button>
+        <div class="side-images right"><div class="scrolling-wrapper"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"></div></div>
+    </div>
+
+    <div id="main-content" class="screen hidden">
+        <div class="fireworks-container"></div>
+        <div class="side-images left"><div class="scrolling-wrapper"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"></div></div>
+        <h1 id="greeting-message"></h1>
+        <img id="final-gumbad-image" src="gumbad4.gif" alt="Gumbad Mubarak">
+        <!-- === SHARE BUTTON WAPAS ADD KIYA GAYA HAI === -->
+        <button id="share-button"><img src="whatsapp-logo.gif" alt="WhatsApp Logo">Share Karein</button>
+        <div class="side-images right"><div class="scrolling-wrapper"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"><img src="gumbad1.png"><img src="gumbad2.png"><img src="gumbad3.png"></div></div>
+    </div>
+    
+    <audio id="naat-audio" src="naat.mp3" loop></audio>
+    <audio id="naat1-audio" src="naat1.mp3" loop></audio>
+
+    <script>
+        const splashScreen = document.getElementById('splash-screen');
+        const nameEntryScreen = document.getElementById('name-entry-screen');
+        const mainContent = document.getElementById('main-content');
+        const nameInput = document.getElementById('name-input');
+        const submitNameButton = document.getElementById('submit-name-button');
+        const greetingMessage = document.getElementById('greeting-message');
+        const shareButton = document.getElementById('share-button'); // Share button ko select kiya
+        const naatAudio = document.getElementById('naat-audio');
+        const naat1Audio = document.getElementById('naat1-audio');
+        const fireworksContainer = document.querySelector('.fireworks-container');
+        let fireworksInterval;
+
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const sharedName = urlParams.get('name');
+
+            if (sharedName) {
+                splashScreen.classList.add('hidden');
+                nameEntryScreen.classList.add('hidden');
+                mainContent.classList.remove('hidden');
+                greetingMessage.innerText = `${decodeURIComponent(sharedName)} Ki Taraf Se Rabi ul Awwal Mubarak`;
+                shareButton.classList.add('hidden'); // Recipient ko share button nahi dikhega
+                naat1Audio.play().catch(e => {});
+                createFireworks();
+            } else {
+                splashScreen.classList.remove('hidden');
+            }
+        };
+
+        splashScreen.addEventListener('click', () => {
+            splashScreen.classList.add('hidden');
+            nameEntryScreen.classList.remove('hidden');
+            naatAudio.play().catch(e => {});
+        });
+        
+        // "Aage Badhein" button ka kaam ab final screen dikhana hai
+        submitNameButton.addEventListener('click', () => {
+            if (nameInput.value.trim() === '') {
+                alert('Barae karam apna naam likhein!');
+                return;
+            }
+            naatAudio.pause();
+            naatAudio.currentTime = 0;
+            nameEntryScreen.classList.add('hidden');
+            mainContent.classList.remove('hidden');
+            
+            // Pehle user ko glowing text dikhega
+            greetingMessage.innerText = '1500 Rabi ul Awwal Mubarak';
+
+            naat1Audio.play().catch(e => {});
+            if (!fireworksInterval) {
+                createFireworks();
+            }
+        });
+
+        // Final screen par jo "Share Karein" button hai, uska kaam link share karna hai
+        shareButton.addEventListener('click', () => {
+            const userName = nameInput.value.trim();
+            // Yahan nameInput se naam liya jayega jo user ne pehle daala tha
+            
+            const baseURL = window.location.origin + window.location.pathname;
+            const shareURL = `${baseURL}?name=${encodeURIComponent(userName)}`;
+
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Rabi ul Awwal Mubarak',
+                    text: `✨ ${userName} ne aapko Rabi ul Awwal ki Mubarakbad bheji hai ✨`,
+                    url: shareURL
+                }).catch(console.error);
+            } else {
+                alert('Aapka browser is feature ko support nahi karta.');
+            }
+        });
+
+        function createFireworks() {
+           if (fireworksInterval) clearInterval(fireworksInterval);
+           fireworksInterval = setInterval(() => {
+                const firework = document.createElement('div');
+                firework.className = 'firework';
+                firework.style.left = `${Math.random() * 100}vw`;
+                firework.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 50%)`;
+                fireworksContainer.appendChild(firework);
+                setTimeout(() => { firework.remove(); }, 1500);
+            }, 500);
+        }
+    </script>
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : '1587c06a1c6703489254cb31589d633a',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/1587c06a1c6703489254cb31589d633a/invoke.js"></script>
